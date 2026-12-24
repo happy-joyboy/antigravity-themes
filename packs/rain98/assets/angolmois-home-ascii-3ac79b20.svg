@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <style>
+    @keyframes rain45 {
+      from { transform: translate(0px, 0px); }
+      to { transform: translate(-800px, 800px); }
+    }
+    @keyframes glitchPulse {
+      0%, 92%, 100% { opacity: 1; }
+      94% { opacity: 0.55; }
+      96% { opacity: 0.9; }
+    }
+    .rain-layer {
+      animation-name: rain45;
+      animation-timing-function: linear;
+      animation-iteration-count: infinite;
+      will-change: transform;
+    }
+    .rain-fg { animation-duration: 10.50s; }
+    .rain-mid { animation-duration: 16.00s; }
+    .rain-bg { animation-duration: 23.00s; }
+    .crt-flicker { animation: glitchPulse 9s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .rain-layer, .crt-flicker { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <radialGradient id="shibuyaGlowTop" cx="22%" cy="14%" r="60%">
+      <stop offset="0%" stop-color="#f25c54" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#f25c54" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#120b0d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shibuyaGlowRight" cx="84%" cy="76%" r="52%">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0.16"/>
+      <stop offset="48%" stop-color="#d97706" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#120b0d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bgWash" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a0d11"/>
+      <stop offset="55%" stop-color="#120b0d"/>
+      <stop offset="100%" stop-color="#0a0507"/>
+    </linearGradient>
+    <pattern id="crtScan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" fill-opacity="0.24"/>
+    </pattern>
+    <g id="rainTileBg" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0"><text x="359" y="758" fill-opacity="0.37">:</text><text x="668" y="610" fill-opacity="0.20">`</text><text x="637" y="460" fill-opacity="0.33">'</text><text x="320" y="657" fill-opacity="0.18">98</text><text x="526" y="571" fill-opacity="0.27">/</text><text x="667" y="25" fill-opacity="0.33">98</text><text x="680" y="483" fill-opacity="0.31">/</text><text x="155" y="54" fill-opacity="0.37">.</text><text x="585" y="729" fill-opacity="0.31">:</text><text x="90" y="742" fill-opacity="0.19">98</text><text x="98" y="363" fill-opacity="0.22">.</text><text x="143" y="314" fill-opacity="0.35">/</text><text x="657" y="226" fill-opacity="0.36">98</text><text x="632" y="481" fill-opacity="0.15">.</text><text x="100" y="332" fill-opacity="0.19">'</text><text x="10" y="745" fill-opacity="0.38">.</text><text x="516" y="247" fill-opacity="0.20">`</text><text x="635" y="71" fill-opacity="0.27">`</text><text x="402" y="428" fill-opacity="0.33">'</text><text x="176" y="5" fill-opacity="0.15">/</text><text x="663" y="14" fill-opacity="0.21">:</text><text x="430" y="328" fill-opacity="0.33">98</text><text x="320" y="506" fill-opacity="0.19">.</text><text x="9" y="390" fill-opacity="0.31">/</text><text x="295" y="651" fill-opacity="0.28">'</text><text x="341" y="115" fill-opacity="0.30">`</text><text x="122" y="482" fill-opacity="0.32">/</text><text x="250" y="412" fill-opacity="0.31">'</text><text x="277" y="319" fill-opacity="0.18">'</text><text x="188" y="168" fill-opacity="0.28">/</text><text x="241" y="35" fill-opacity="0.29">:</text><text x="636" y="160" fill-opacity="0.31">/</text></g>
+    <g id="rainTileMid" fill="#f25c54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="0"><text x="94" y="114" fill-opacity="0.47">/</text><text x="204" y="453" fill-opacity="0.36">/</text><text x="635" y="669" fill-opacity="0.60">:</text><text x="324" y="75" fill-opacity="0.35">/</text><text x="225" y="567" fill-opacity="0.64">'</text><text x="418" y="115" fill-opacity="0.32">/</text><text x="421" y="47" fill-opacity="0.59">/</text><text x="20" y="346" fill-opacity="0.59">:</text><text x="132" y="41" fill-opacity="0.47">雨</text><text x="477" y="468" fill-opacity="0.55">'</text><text x="294" y="412" fill-opacity="0.60">/</text><text x="112" y="362" fill-opacity="0.40">'</text><text x="346" y="120" fill-opacity="0.59">/</text><text x="498" y="734" fill-opacity="0.46">:</text><text x="674" y="391" fill-opacity="0.49">'</text><text x="680" y="467" fill-opacity="0.42">/</text><text x="185" y="652" fill-opacity="0.50">'</text><text x="530" y="614" fill-opacity="0.43">'</text><text x="467" y="537" fill-opacity="0.47">:</text><text x="296" y="167" fill-opacity="0.61">/</text><text x="609" y="535" fill-opacity="0.31">/</text><text x="717" y="135" fill-opacity="0.49">/</text><text x="110" y="698" fill-opacity="0.55">/</text><text x="161" y="665" fill-opacity="0.42">雨</text><text x="206" y="684" fill-opacity="0.64">.</text><text x="670" y="364" fill-opacity="0.57">/</text></g>
+    <g id="rainTileFg" fill="#fca5a5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" letter-spacing="0"><text x="473" y="101" fill-opacity="0.59">/</text><text x="634" y="240" fill-opacity="0.72">//</text><text x="323" y="367" fill-opacity="0.92">/</text><text x="433" y="159" fill-opacity="0.66">/'</text><text x="354" y="779" fill-opacity="0.95">/</text><text x="499" y="561" fill-opacity="0.71">//</text><text x="51" y="750" fill-opacity="0.79">/</text><text x="168" y="123" fill-opacity="0.60">╱</text><text x="651" y="508" fill-opacity="0.77">/</text><text x="408" y="567" fill-opacity="0.68">/</text><text x="35" y="711" fill-opacity="0.71">╱</text><text x="688" y="688" fill-opacity="0.72">╱</text><text x="366" y="686" fill-opacity="0.84">/'</text><text x="509" y="590" fill-opacity="0.87">/</text><text x="638" y="520" fill-opacity="0.67">/</text><text x="208" y="427" fill-opacity="0.83">/</text><text x="478" y="85" fill-opacity="0.62">╱</text><text x="454" y="414" fill-opacity="0.81">╱</text></g>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bgWash)"/>
+  <rect width="1600" height="900" fill="url(#shibuyaGlowTop)"/>
+  <rect width="1600" height="900" fill="url(#shibuyaGlowRight)"/>
+  
+  <g opacity="0.58">
+    <path d="M0 900 L0 640 L75 640 L75 560 L140 560 L140 610 L210 610 L210 490 L295 490 L295 585 L370 585 L370 520 L460 520 L460 630 L535 630 L535 445 L620 445 L620 570 L690 570 L690 500 L780 500 L780 615 L865 615 L865 470 L945 470 L945 555 L1035 555 L1035 430 L1130 430 L1130 595 L1220 595 L1220 510 L1320 510 L1320 620 L1410 620 L1410 480 L1510 480 L1510 600 L1600 600 L1600 900 Z" fill="#0b0507"/>
+    <rect x="232" y="518" width="10" height="14" fill="#f25c54" opacity="0.45"/>
+    <rect x="252" y="544" width="10" height="14" fill="#fbbf24" opacity="0.32"/>
+    <rect x="558" y="476" width="12" height="16" fill="#fca5a5" opacity="0.42"/>
+    <rect x="582" y="512" width="10" height="14" fill="#f25c54" opacity="0.28"/>
+    <rect x="892" y="502" width="10" height="16" fill="#fbbf24" opacity="0.35"/>
+    <rect x="1062" y="468" width="14" height="18" fill="#f25c54" opacity="0.48"/>
+    <rect x="1088" y="510" width="10" height="14" fill="#fca5a5" opacity="0.35"/>
+    <rect x="1440" y="512" width="12" height="16" fill="#f25c54" opacity="0.4"/>
+    <text x="58" y="88" fill="#fca5a5" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="3">VHS // 1999.07.01 // ANGOLMOIS</text>
+    <text x="58" y="114" fill="#f25c54" fill-opacity="0.50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2">RAIN98 // END OF THE CENTURY</text>
+  </g>
+  <g class="crt-flicker" opacity="0.88">
+    <g class="rain-layer rain-bg"><use href="#rainTileBg" x="0" y="-800"/><use href="#rainTileBg" x="0" y="0"/><use href="#rainTileBg" x="0" y="800"/><use href="#rainTileBg" x="800" y="-800"/><use href="#rainTileBg" x="800" y="0"/><use href="#rainTileBg" x="800" y="800"/><use href="#rainTileBg" x="1600" y="-800"/><use href="#rainTileBg" x="1600" y="0"/><use href="#rainTileBg" x="1600" y="800"/></g>
+    <g class="rain-layer rain-mid"><use href="#rainTileMid" x="0" y="-800"/><use href="#rainTileMid" x="0" y="0"/><use href="#rainTileMid" x="0" y="800"/><use href="#rainTileMid" x="800" y="-800"/><use href="#rainTileMid" x="800" y="0"/><use href="#rainTileMid" x="800" y="800"/><use href="#rainTileMid" x="1600" y="-800"/><use href="#rainTileMid" x="1600" y="0"/><use href="#rainTileMid" x="1600" y="800"/></g>
+    <g class="rain-layer rain-fg"><use href="#rainTileFg" x="0" y="-800"/><use href="#rainTileFg" x="0" y="0"/><use href="#rainTileFg" x="0" y="800"/><use href="#rainTileFg" x="800" y="-800"/><use href="#rainTileFg" x="800" y="0"/><use href="#rainTileFg" x="800" y="800"/><use href="#rainTileFg" x="1600" y="-800"/><use href="#rainTileFg" x="1600" y="0"/><use href="#rainTileFg" x="1600" y="800"/></g>
+  </g>
+  <rect width="1600" height="900" fill="url(#crtScan)" opacity="0.55"/>
+</svg>

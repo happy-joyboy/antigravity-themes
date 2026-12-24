@@ -1,0 +1,57 @@
+{
+  "id": "rain98-angolmois",
+  "label": "Rain98 \u00b7 Angolmois",
+  "mode": "dark",
+  "seeds": {
+    "background": "#120b0d",
+    "foreground": "#f3e6dc",
+    "primary": "#f25c54",
+    "primaryForeground": "#17090a",
+    "codeForeground": "#f6ad55",
+    "sidebar": "#0c0709",
+    "card": "#1c1114",
+    "homeGlow": "#f25c5433",
+    "border": "#f25c5426",
+    "cardBorder": "#f6ad5530",
+    "link": "#fca5a5",
+    "success": "#86efac",
+    "warning": "#fbbf24",
+    "error": "#fb7185",
+    "sidebarStrong": "#080406",
+    "cardStrong": "#24151a",
+    "borderStrong": "#f25c5455",
+    "cardBorderStrong": "#f6ad5566"
+  },
+  "syntax": {
+    "comment": "#a6828a",
+    "punctuation": "#c4a6ad",
+    "property": "#fca5a5",
+    "deleted": "#fb7185",
+    "inserted": "#86efac",
+    "tag": "#f25c54",
+    "constant": "#e879f9",
+    "number": "#fbbf24",
+    "string": "#a7f3d0",
+    "attrName": "#fdba74",
+    "builtin": "#f97316",
+    "operator": "#d6b4bc",
+    "variable": "#f3e6dc",
+    "attrValue": "#a7f3d0",
+    "keyword": "#f472b6",
+    "function": "#f6ad55",
+    "className": "#fde68a",
+    "regex": "#fb7185"
+  },
+  "wallpapers": {
+    "chat": {
+      "src": "assets/angolmois-chat-860e94ed.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "home": {
+      "src": "assets/angolmois-home.jpg",
+      "rendering": "auto",
+      "opacity": 0.88
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "mob-psycho-100-mob-psychic-violet",
+  "label": "Mob ???% · Psychic Violet",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0b0714",
+    "foreground": "#f3ecff",
+    "primary": "#e879f9",
+    "primaryForeground": "#12061c",
+    "codeForeground": "#67e8f9",
+    "sidebar": "#06040c",
+    "card": "#150e24",
+    "homeGlow": "#d946ef40",
+    "border": "#c084fc2e",
+    "cardBorder": "#e879f93d",
+    "link": "#f0abfc",
+    "success": "#4ade80",
+    "warning": "#fde047",
+    "error": "#fb7185",
+    "borderStrong": "#c084fc66",
+    "cardBorderStrong": "#e879f977",
+    "cardStrong": "#1a112d",
+    "sidebarStrong": "#05030a"
+  },
+  "syntax": {
+    "comment": "#9d88c4",
+    "punctuation": "#b8a8d9",
+    "property": "#67e8f9",
+    "deleted": "#fb7185",
+    "inserted": "#4ade80",
+    "tag": "#e879f9",
+    "constant": "#c084fc",
+    "number": "#fde047",
+    "string": "#5eead4",
+    "attrName": "#f0abfc",
+    "builtin": "#38bdf8",
+    "operator": "#d8b4fe",
+    "variable": "#f3ecff",
+    "attrValue": "#86efac",
+    "keyword": "#f472b6",
+    "function": "#67e8f9",
+    "className": "#fde68a",
+    "regex": "#fb923c"
+  },
+  "wallpapers": {
+    "chat": {
+      "src": "assets/ts-mob-psycho-100-mob-psychic-violet-chat-9c8c311a.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "home": {
+      "src": "assets/gallery/1163229.jpg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

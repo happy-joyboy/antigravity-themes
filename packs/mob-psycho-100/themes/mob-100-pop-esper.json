@@ -1,0 +1,57 @@
+{
+  "id": "mob-psycho-100-mob-100-pop-esper",
+  "label": "Mob 100% · Pop Esper",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0a0d1c",
+    "foreground": "#f4f6ff",
+    "primary": "#ff4d94",
+    "primaryForeground": "#140510",
+    "codeForeground": "#4ade80",
+    "sidebar": "#060812",
+    "card": "#131933",
+    "homeGlow": "#ff4d9438",
+    "border": "#38bdf82c",
+    "cardBorder": "#ff4d9438",
+    "link": "#38bdf8",
+    "success": "#4ade80",
+    "warning": "#fbbf24",
+    "error": "#fb7185",
+    "borderStrong": "#38bdf866",
+    "cardBorderStrong": "#ff4d9470",
+    "cardStrong": "#182042",
+    "sidebarStrong": "#04060d"
+  },
+  "syntax": {
+    "comment": "#8c9cc7",
+    "punctuation": "#aebae0",
+    "property": "#38bdf8",
+    "deleted": "#fb7185",
+    "inserted": "#4ade80",
+    "tag": "#ff4d94",
+    "constant": "#c084fc",
+    "number": "#fbbf24",
+    "string": "#4ade80",
+    "attrName": "#67e8f9",
+    "builtin": "#f472b6",
+    "operator": "#cbd5e1",
+    "variable": "#f4f6ff",
+    "attrValue": "#86efac",
+    "keyword": "#ff6ba6",
+    "function": "#38bdf8",
+    "className": "#fde047",
+    "regex": "#fb923c"
+  },
+  "wallpapers": {
+    "chat": {
+      "src": "assets/ts-mob-psycho-100-mob-100-pop-esper-chat-16262485.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "home": {
+      "src": "assets/gallery/1324982.jpeg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

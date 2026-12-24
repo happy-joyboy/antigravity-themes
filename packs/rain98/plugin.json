@@ -1,0 +1,12 @@
+{
+  "name": "rain98",
+  "displayName": "Rain98",
+  "description": "Three distinct 1998 Shibuya rainy themes (Midnight Shibuya, Angolmois, Payphone 98) with lightweight animated 45\u00b0 diagonal ASCII rain, custom round-robin background gallery, plain pixel-art Reina mascot, live visual toggles, and adaptive ambient rain audio.",
+  "logo": "assets/logo.svg",
+  "version": "0.3.0",
+  "suggestedPrompts": [
+    "Open Rain98 Studio to tweak rain speed, density, and the Reina mascot",
+    "Switch Rain98 to slow heavy rain with ASCII home wallpaper",
+    "List the ambient audio tracks currently loaded in Rain98"
+  ]
+}

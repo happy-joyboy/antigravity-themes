@@ -1,0 +1,57 @@
+{
+  "id": "kintsugi-midnight",
+  "label": "Kintsugi Midnight",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0c0b10",
+    "foreground": "#f5efe6",
+    "primary": "#f5b841",
+    "primaryForeground": "#140f04",
+    "codeForeground": "#6ee7b7",
+    "sidebar": "#08070b",
+    "card": "#17151f",
+    "homeGlow": "#f5b84138",
+    "border": "#f5b8412b",
+    "cardBorder": "#f5b8413a",
+    "link": "#fcd34d",
+    "success": "#6ee7b7",
+    "warning": "#fbbf24",
+    "error": "#fb7185",
+    "borderStrong": "#f5b84166",
+    "cardBorderStrong": "#fcd34d70",
+    "cardStrong": "#1e1b28",
+    "sidebarStrong": "#050408"
+  },
+  "syntax": {
+    "comment": "#9b8e7e",
+    "punctuation": "#a89f91",
+    "property": "#6ee7b7",
+    "deleted": "#fb7185",
+    "inserted": "#6ee7b7",
+    "tag": "#f5b841",
+    "constant": "#f9a8d4",
+    "number": "#fcd34d",
+    "string": "#86efac",
+    "attrName": "#fcd34d",
+    "builtin": "#38bdf8",
+    "operator": "#d6ccc2",
+    "variable": "#f5efe6",
+    "attrValue": "#6ee7b7",
+    "keyword": "#fb923c",
+    "function": "#f5b841",
+    "className": "#fde68a",
+    "regex": "#f472b6"
+  },
+  "wallpapers": {
+    "chat": {
+      "src": "assets/ts-kintsugi-midnight-chat-431bfbf3.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "home": {
+      "src": "assets/ts-kintsugi-midnight-home-76bdd778.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

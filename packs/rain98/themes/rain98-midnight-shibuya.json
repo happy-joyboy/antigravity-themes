@@ -1,0 +1,57 @@
+{
+  "id": "rain98-midnight-shibuya",
+  "label": "Rain98 \u00b7 Midnight Shibuya",
+  "mode": "dark",
+  "seeds": {
+    "background": "#090e1a",
+    "foreground": "#dce8f8",
+    "primary": "#4fc3f7",
+    "primaryForeground": "#06101c",
+    "codeForeground": "#7dd3fc",
+    "sidebar": "#060a14",
+    "card": "#0f1729",
+    "homeGlow": "#38bdf833",
+    "border": "#38bdf824",
+    "cardBorder": "#60a5fa30",
+    "link": "#67e8f9",
+    "success": "#4ade80",
+    "warning": "#fbbf24",
+    "error": "#fb7185",
+    "sidebarStrong": "#050811",
+    "cardStrong": "#131e36",
+    "borderStrong": "#60a5fa55",
+    "cardBorderStrong": "#7dd3fc66"
+  },
+  "syntax": {
+    "comment": "#7c93b8",
+    "punctuation": "#8aa4c8",
+    "property": "#7dd3fc",
+    "deleted": "#fb7185",
+    "inserted": "#4ade80",
+    "tag": "#60a5fa",
+    "constant": "#c084fc",
+    "number": "#fbbf24",
+    "string": "#6ee7b7",
+    "attrName": "#93c5fd",
+    "builtin": "#38bdf8",
+    "operator": "#94a3b8",
+    "variable": "#e2e8f0",
+    "attrValue": "#6ee7b7",
+    "keyword": "#a78bfa",
+    "function": "#67e8f9",
+    "className": "#fde68a",
+    "regex": "#f472b6"
+  },
+  "wallpapers": {
+    "chat": {
+      "src": "assets/midnight-shibuya-chat-dca9929a.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "home": {
+      "src": "assets/midnight-shibuya-home.png",
+      "rendering": "auto",
+      "opacity": 0.88
+    }
+  }
+}

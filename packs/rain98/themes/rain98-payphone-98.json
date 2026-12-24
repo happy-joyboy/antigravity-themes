@@ -1,0 +1,57 @@
+{
+  "id": "rain98-payphone-98",
+  "label": "Rain98 \u00b7 Payphone 98",
+  "mode": "light",
+  "seeds": {
+    "background": "#edf0ea",
+    "foreground": "#1c2422",
+    "primary": "#0f766e",
+    "primaryForeground": "#f4f9f7",
+    "codeForeground": "#0d635c",
+    "sidebar": "#e2e7df",
+    "card": "#f6f8f4",
+    "homeGlow": "#0f766e26",
+    "border": "#1c24221f",
+    "cardBorder": "#0f766e2e",
+    "link": "#0f766e",
+    "success": "#15803d",
+    "warning": "#b45309",
+    "error": "#be123c",
+    "sidebarStrong": "#d7ded4",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#1c242244",
+    "cardBorderStrong": "#0f766e55"
+  },
+  "syntax": {
+    "comment": "#52635f",
+    "punctuation": "#475569",
+    "property": "#0f766e",
+    "deleted": "#be123c",
+    "inserted": "#15803d",
+    "tag": "#0369a1",
+    "constant": "#7c3aed",
+    "number": "#b45309",
+    "string": "#047857",
+    "attrName": "#0e7490",
+    "builtin": "#0d9488",
+    "operator": "#334155",
+    "variable": "#1c2422",
+    "attrValue": "#047857",
+    "keyword": "#9f1239",
+    "function": "#0369a1",
+    "className": "#92400e",
+    "regex": "#a21caf"
+  },
+  "wallpapers": {
+    "chat": {
+      "src": "assets/payphone-98-chat-cb0340e3.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "home": {
+      "src": "assets/payphone-98-home.png",
+      "rendering": "auto",
+      "opacity": 0.88
+    }
+  }
+}

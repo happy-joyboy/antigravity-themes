@@ -1,0 +1,57 @@
+{
+  "id": "mob-psycho-100-mob-sunflower-day",
+  "label": "Mob · Sunflower Day",
+  "mode": "light",
+  "seeds": {
+    "background": "#edf2f6",
+    "foreground": "#131d29",
+    "primary": "#b45309",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#be123c",
+    "sidebar": "#e1e9f0",
+    "card": "#fafcfe",
+    "homeGlow": "#f59e0b36",
+    "border": "#0f172a1f",
+    "cardBorder": "#0284c733",
+    "link": "#0369a1",
+    "success": "#15803d",
+    "warning": "#b45309",
+    "error": "#be123c",
+    "borderStrong": "#0f172a40",
+    "cardBorderStrong": "#0284c766",
+    "cardStrong": "#ffffff",
+    "sidebarStrong": "#d5e0ea"
+  },
+  "syntax": {
+    "comment": "#4c6275",
+    "punctuation": "#475569",
+    "property": "#0369a1",
+    "deleted": "#be123c",
+    "inserted": "#15803d",
+    "tag": "#0284c7",
+    "constant": "#7c3aed",
+    "number": "#b45309",
+    "string": "#047857",
+    "attrName": "#0e7490",
+    "builtin": "#b45309",
+    "operator": "#334155",
+    "variable": "#131d29",
+    "attrValue": "#15803d",
+    "keyword": "#be123c",
+    "function": "#0369a1",
+    "className": "#92400e",
+    "regex": "#9d174d"
+  },
+  "wallpapers": {
+    "chat": {
+      "src": "assets/ts-mob-psycho-100-mob-sunflower-day-chat-3ecaebf5.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "home": {
+      "src": "assets/gallery/1277303.jpg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}
